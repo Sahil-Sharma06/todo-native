@@ -1,0 +1,31 @@
+# Monorepo root ignore. The RN app (TodoApp/) has its own detailed .gitignore.
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.*
+yarn-error.*
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Build artifacts
+build/
+dist/
+
+# Assignment brief — contains a third party's contact details; keep out of the
+# public repo. Remove this line if you intend to publish it.
+SRS.pdf
